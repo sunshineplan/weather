@@ -3,8 +3,8 @@ module github.com/sunshineplan/weather
 go 1.27
 
 require (
-	github.com/chromedp/cdproto v0.161.6
-	github.com/chromedp/chromedp v0.24.8
+	github.com/chromedp/cdproto v0.162.7
+	github.com/chromedp/chromedp v0.25.0
 	github.com/sunshineplan/chrome v1.2.4
 	github.com/sunshineplan/utils v0.1.86
 )
