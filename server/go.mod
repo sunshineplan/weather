@@ -4,7 +4,7 @@ go 1.27
 
 require (
 	github.com/HugoSmits86/nativewebp v1.3.0
-	github.com/gin-contrib/cors v1.7.12
+	github.com/gin-contrib/cors v1.7.13
 	github.com/gin-gonic/gin v1.13.0
 	github.com/sunshineplan/ai v1.0.23
 	github.com/sunshineplan/database/mongodb v1.0.15
